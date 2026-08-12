@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 2 / 100** (4 problems completed)
+> **Current Progress:** **Day 3 / 100** (6 problems completed)
 
 ---
 
@@ -22,6 +22,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | :---: | :---: | :--- | :--- |
 | **Day 01** | 10 Aug 2026 | `day1_code1.c`, `day1_code2.c` | Sum of two numbers, Basic arithmetic operations |
 | **Day 02** | 11 Aug 2026 | `day2_code1.c`, `day2_code2.c` | Rectangle Area/Perimeter, Circle Area/Circumference |
+| **Day 03** | 12 Aug 2026 | `day3_code1.c`, `day3_code2.c` | Celsius to Fahrenheit, Swap with 3rd variable |
 
 ---
 
