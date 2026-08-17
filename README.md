@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 7 / 100** (14 problems completed)
+> **Current Progress:** **Day 8 / 100** (16 problems completed)
 
 ---
 
@@ -27,6 +27,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 05** | 14 Aug 2026 | `day5_code1.c`, `day5_code2.c` | Simple & Compound Interest, Seconds to HH:MM:SS |
 | **Day 06** | 15 Aug 2026 | `day6_code1.c`, `day6_code2.c` | Even or Odd, Positive / Negative / Zero |
 | **Day 07** | 16 Aug 2026 | `day7_code1.c`, `day7_code2.c` | Leap Year check, Vowel or Consonant |
+| **Day 08** | 17 Aug 2026 | `day8_code1.c`, `day8_code2.c` | Character classification, Largest of three numbers |
 
 ---
 
