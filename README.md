@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 14 / 100** (28 problems completed)
+> **Current Progress:** **Day 15 / 100** (30 problems completed)
 
 ---
 
@@ -34,6 +34,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 12** | 21 Aug 2026 | `day12_code1.c`, `day12_code2.c` | Library fine calculation, Electricity bill tier |
 | **Day 13** | 22 Aug 2026 | `day13_code1.c`, `day13_code2.c` | Basic Calculator, Numbers from 1 to n |
 | **Day 14** | 23 Aug 2026 | `day14_code1.c`, `day14_code2.c` | Sum of odd numbers, Product of even numbers |
+| **Day 15** | 24 Aug 2026 | `day15_code1.c`, `day15_code2.c` | Factorial, Reverse a number |
 
 ---
 
