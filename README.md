@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 27 / 100** (54 problems completed)
+> **Current Progress:** **Day 28 / 100** (56 problems completed)
 
 ---
 
@@ -47,6 +47,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 25** | 03 Sep 2026 | `day25_code1.c`, `day25_code2.c` | Reverse digit pattern, Inverted star triangle |
 | **Day 26** | 04 Sep 2026 | `day26_code1.c`, `day26_code2.c` | Aligned number pattern, Star diamond pattern |
 | **Day 27** | 05 Sep 2026 | `day27_code1.c`, `day27_code2.c` | Expanding star pattern, Star diamond layers |
+| **Day 28** | 06 Sep 2026 | `day28_code1.c`, `day28_code2.c` | Prime numbers 1 to n, Read & print 1D array |
 
 ---
 
