@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 29 / 100** (58 problems completed)
+> **Current Progress:** **Day 30 / 100** (60 problems completed)
 
 ---
 
@@ -49,6 +49,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 27** | 05 Sep 2026 | `day27_code1.c`, `day27_code2.c` | Expanding star pattern, Star diamond layers |
 | **Day 28** | 06 Sep 2026 | `day28_code1.c`, `day28_code2.c` | Prime numbers 1 to n, Read & print 1D array |
 | **Day 29** | 07 Sep 2026 | `day29_code1.c`, `day29_code2.c` | Sum of array elements, Max & Min in array |
+| **Day 30** | 08 Sep 2026 | `day30_code1.c`, `day30_code2.c` | Count even/odd in array, Count pos/neg/zero |
 
 ---
 
