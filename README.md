@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 31 / 100** (62 problems completed)
+> **Current Progress:** **Day 32 / 100** (64 problems completed)
 
 ---
 
@@ -51,6 +51,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 29** | 07 Sep 2026 | `day29_code1.c`, `day29_code2.c` | Sum of array elements, Max & Min in array |
 | **Day 30** | 08 Sep 2026 | `day30_code1.c`, `day30_code2.c` | Count even/odd in array, Count pos/neg/zero |
 | **Day 31** | 09 Sep 2026 | `day31_code1.c`, `day31_code2.c` | Linear search, Reverse array in-place |
+| **Day 32** | 10 Sep 2026 | `day32_code1.c`, `day32_code2.c` | Merge two arrays, Most frequent digit |
 
 ---
 
