@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 36 / 100** (72 problems completed)
+> **Current Progress:** **Day 37 / 100** (74 problems completed)
 
 ---
 
@@ -56,6 +56,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 34** | 12 Sep 2026 | `day34_code1.c`, `day34_code2.c` | Insert at index, Delete from array |
 | **Day 35** | 13 Sep 2026 | `day35_code1.c`, `day35_code2.c` | Second largest in array, Rotate array by k |
 | **Day 36** | 14 Sep 2026 | `day36_code1.c`, `day36_code2.c` | Read & print matrix, Sum of matrix elements |
+| **Day 37** | 15 Sep 2026 | `day37_code1.c`, `day37_code2.c` | Row sums in array, Transpose of matrix |
 
 ---
 
