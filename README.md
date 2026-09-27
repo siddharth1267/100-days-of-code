@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 48 / 100** (96 problems completed)
+> **Current Progress:** **Day 49 / 100** (98 problems completed)
 
 ---
 
@@ -68,6 +68,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 46** | 24 Sep 2026 | `day46_code1.c`, `day46_code2.c` | Remove vowels, First repeating character |
 | **Day 47** | 25 Sep 2026 | `day47_code1.c`, `day47_code2.c` | Anagram check, Longest word in sentence |
 | **Day 48** | 26 Sep 2026 | `day48_code1.c`, `day48_code2.c` | String rotation check, Reverse each word in sentence |
+| **Day 49** | 27 Sep 2026 | `day49_code1.c`, `day49_code2.c` | Initials of name, Initials with full surname |
 
 ---
 
