@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 51 / 100** (101 problems completed)
+> **Current Progress:** **Day 52 / 100** (102 problems completed)
 
 ---
 
@@ -71,6 +71,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 49** | 27 Sep 2026 | `day49_code1.c`, `day49_code2.c` | Initials of name, Initials with full surname |
 | **Day 50** | 28 Sep 2026 | `day50_code1.c`, `day50_code2.c` | Date format conversion, Print all substrings |
 | **Day 51** | 29 Sep 2026 | `day51_code1.c` | First and last occurrence in sorted array |
+| **Day 52** | 30 Sep 2026 | `day52_code1.c` | Ceil of x in sorted array |
 
 ---
 
