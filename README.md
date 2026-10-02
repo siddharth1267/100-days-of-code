@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 53 / 100** (103 problems completed)
+> **Current Progress:** **Day 54 / 100** (104 problems completed)
 
 ---
 
@@ -73,6 +73,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 51** | 29 Sep 2026 | `day51_code1.c` | First and last occurrence in sorted array |
 | **Day 52** | 30 Sep 2026 | `day52_code1.c` | Ceil of x in sorted array |
 | **Day 53** | 01 Oct 2026 | `day53_code1.c` | Pivot index of array (left sum == right sum) |
+| **Day 54** | 02 Oct 2026 | `day54_code1.c` | Pivot integer x |
 
 ---
 
