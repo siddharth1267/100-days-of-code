@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 54 / 100** (104 problems completed)
+> **Current Progress:** **Day 55 / 100** (105 problems completed)
 
 ---
 
@@ -74,6 +74,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 52** | 30 Sep 2026 | `day52_code1.c` | Ceil of x in sorted array |
 | **Day 53** | 01 Oct 2026 | `day53_code1.c` | Pivot index of array (left sum == right sum) |
 | **Day 54** | 02 Oct 2026 | `day54_code1.c` | Pivot integer x |
+| **Day 55** | 03 Oct 2026 | `day55_code1.c` | Majority element (Boyer-Moore) |
 
 ---
 
