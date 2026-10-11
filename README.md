@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 57 / 100** (107 problems completed)
+> **Current Progress:** **Day 58 / 100** (108 problems completed)
 
 ---
 
@@ -78,6 +78,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 56** | 04 Oct 2026 | `day56_code1.c` | Next greater element |
 | *Break* | *05–09 Oct* | *Mid-Semester Break* | *Paused* |
 | **Day 57** | 10 Oct 2026 | `day57_code1.c` | Previous greater element |
+| **Day 58** | 11 Oct 2026 | `day58_code1.c` | Product of array except self |
 
 ---
 
