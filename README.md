@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 58 / 100** (108 problems completed)
+> **Current Progress:** **Day 59 / 100** (109 problems completed)
 
 ---
 
@@ -79,6 +79,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | *Break* | *05–09 Oct* | *Mid-Semester Break* | *Paused* |
 | **Day 57** | 10 Oct 2026 | `day57_code1.c` | Previous greater element |
 | **Day 58** | 11 Oct 2026 | `day58_code1.c` | Product of array except self |
+| **Day 59** | 12 Oct 2026 | `day59_code1.c` | Maximum sum of subarray of size k |
 
 ---
 
