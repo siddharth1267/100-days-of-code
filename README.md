@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 63 / 100** (113 problems completed)
+> **Current Progress:** **Day 64 / 100** (114 problems completed)
 
 ---
 
@@ -84,6 +84,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 61** | 14 Oct 2026 | `day61_code1.c` | First negative integer in each window of size k |
 | **Day 62** | 15 Oct 2026 | `day62_code1.c` | Kadane's algorithm (Max contiguous subarray sum) |
 | **Day 63** | 16 Oct 2026 | `day63_code1.c` | $k^{\text{th}}$ smallest element in array |
+| **Day 64** | 17 Oct 2026 | `day64_code1.c` | Length of longest substring without repeating characters |
 
 ---
 
