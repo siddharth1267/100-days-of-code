@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 75 / 100** (125 problems completed)
+> **Current Progress:** **Day 76 / 100** (126 problems completed)
 
 ---
 
@@ -96,6 +96,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 73** | 26 Oct 2026 | `day73_code1.c` | Count characters, words, and lines in a text file |
 | **Day 74** | 27 Oct 2026 | `day74_code1.c` | Copy source file to destination using fgetc and fputc |
 | **Day 75** | 28 Oct 2026 | `day75_code1.c` | Append text to existing file without overwriting |
+| **Day 76** | 29 Oct 2026 | `day76_code1.c` | Check file existence and read content |
 
 ---
 
