@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 79 / 100** (129 problems completed)
+> **Current Progress:** **Day 80 / 100** (130 problems completed)
 
 ---
 
@@ -100,6 +100,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 77** | 30 Oct 2026 | `day77_code1.c` | Convert input.txt lowercase to uppercase and write to output.txt |
 | **Day 78** | 31 Oct 2026 | `day78_code1.c` | Count vowels and consonants in text file |
 | **Day 79** | 01 Nov 2026 | `day79_code1.c` | Sum and average of integers in numbers.txt |
+| **Day 80** | 02 Nov 2026 | `day80_code1.c` | Store and read student records using fprintf and fscanf |
 
 ---
 
