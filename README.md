@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 84 / 100** (134 problems completed)
+> **Current Progress:** **Day 85 / 100** (135 problems completed)
 
 ---
 
@@ -105,6 +105,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 82** | 04 Nov 2026 | `day82_code1.c` | Enum for traffic lights (RED, YELLOW, GREEN) |
 | **Day 83** | 05 Nov 2026 | `day83_code1.c` | Enum for months and days count |
 | **Day 84** | 06 Nov 2026 | `day84_code1.c` | Enum SUCCESS, FAILURE, TIMEOUT status messages |
+| **Day 85** | 07 Nov 2026 | `day85_code1.c` | Explicit enum values starting from 10 |
 
 ---
 
