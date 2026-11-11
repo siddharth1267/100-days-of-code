@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 88 / 100** (138 problems completed)
+> **Current Progress:** **Day 89 / 100** (139 problems completed)
 
 ---
 
@@ -109,6 +109,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 86** | 08 Nov 2026 | `day86_code.1.c` | Menu choices (ADD, SUBTRACT, MULTIPLY) using enum & switch |
 | **Day 87** | 09 Nov 2026 | `day87_code1.c` | Enum for user roles (ADMIN, USER, GUEST) |
 | **Day 88** | 10 Nov 2026 | `day88_code1.c` | Print all enum names and integer values using a loop |
+| **Day 89** | 11 Nov 2026 | `day89_code1.c` | Show that enums store integers by printing assigned values |
 
 ---
 
