@@ -4,7 +4,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 
 > **Reference:** [UPES 100 Days of Code Challenge](https://maitysoumik.github.io/basic-coding-with-c/)  
 > **Course Start Date:** 10 August 2026  
-> **Current Progress:** **Day 95 / 100** (145 problems completed)
+> **Current Progress:** **Day 96 / 100** (146 problems completed)
 
 ---
 
@@ -116,6 +116,7 @@ Solutions in **C** for the **UPES 100 Days of Code Daily Challenge**.
 | **Day 93** | 15 Nov 2026 | `day93_code1.c` | Find and print student with highest marks |
 | **Day 94** | 16 Nov 2026 | `day94_code1.c` | Function accepting structure parameter |
 | **Day 95** | 17 Nov 2026 | `day95_code1.c` | Function returning top student structure |
+| **Day 96** | 18 Nov 2026 | `day96_code1.c` | Employee structure with nested Date structure |
 
 ---
 
